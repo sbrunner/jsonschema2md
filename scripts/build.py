@@ -1,4 +1,4 @@
-# Copyright (c) 2026, Stéphane Brunner
+# Copyright (c) 2026-2027, Stéphane Brunner
 # ruff: noqa: INP001, D103
 import logging
 import sys

@@ -1,4 +1,4 @@
-# Copyright (c) 2026, Stéphane Brunner
+# Copyright (c) 2026-2027, Stéphane Brunner
 """Convert JSON Schema to Markdown documentation."""
 
 __author__ = "Stéphane Brunner"
